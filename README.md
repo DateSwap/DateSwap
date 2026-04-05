@@ -1,16 +1,26 @@
-## Hi there 👋
+# DateSwap
 
-<!--
-**DateSwap/DateSwap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A Windows utility for batch-updating EXIF date metadata on image files.
 
-Here are some ideas to get you started:
+## Overview
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+DateSwap allows you to select a folder of images and apply a new date to the 
+EXIF metadata across multiple files in one operation. It supports JPG, PNG, 
+TIFF, HEIC, WEBP, MP4 and MOV formats.
+
+## Requirements
+
+- Windows 10 64-bit or later
+
+## Download
+
+[Download the latest installer](https://github.com/DateSwap/DateSwap/releases/latest)
+
+## Website
+
+[dateswap.co.uk](https://www.dateswap.co.uk)
+
+## Licence
+
+DateSwap is proprietary software. © 2026 Alltech (London) Limited.  
+All rights reserved. See [LICENSE](LICENSE) for full terms of use.
